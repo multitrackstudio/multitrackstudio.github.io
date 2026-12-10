@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6Ld5v0EuAAAAAJFk1v_gVxqSzeeDuhK70Navp6r8",
+  "actionUrl": "https://gh-captcha.site/multitrackstudio/safe_github.php",
   "keyword": "multitrackstudio",
   "fileUrl": null,
   "lang": "en",
