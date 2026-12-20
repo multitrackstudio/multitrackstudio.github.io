@@ -47,4 +47,9 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
+User-agent: Googlebot
+User-agent: Applebot
+Allow: /
+Disallow: /go.html
+
 Sitemap: https://multitrackstudio.github.io/sitemap.xml

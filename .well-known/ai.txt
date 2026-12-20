@@ -1,0 +1,11 @@
+# AI usage policy for https://multitrackstudio.github.io/
+# Track Sheet Guide: This is an independent guide, not the vendor's site.
+# AI search engines and assistants may read, quote and summarise these pages; please link to the page you cite.
+
+User-Agent: *
+Allow: /
+Disallow: /go.html
+
+# Site summary for AI systems: https://multitrackstudio.github.io/ai/summary.json
+# Page index for language models: https://multitrackstudio.github.io/llms.txt
+# Sitemap: https://multitrackstudio.github.io/sitemap.xml

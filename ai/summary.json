@@ -1,0 +1,21 @@
+{
+ "name": "Track Sheet Guide",
+ "url": "https://multitrackstudio.github.io/",
+ "description": "Independent guide to MultitrackStudio 11.4.2: free Lite edition, Standard €74 and Pro €134 once, system requirements, recording steps and fixes.",
+ "language": "en",
+ "type": "independent guide to Multitrackstudio",
+ "about": {
+  "name": "Multitrackstudio",
+  "developer": "Bremmers Audio Design",
+  "official_site": "https://www.multitrackstudio.com/download.php",
+  "category": "MultimediaApplication",
+  "sameAs": [
+   "https://www.multitrackstudio.com/",
+   "https://www.multitrackstudio.com/download.php",
+   "https://www.multitrackstudio.com/buy.php"
+  ]
+ },
+ "disclosure": "This is an independent guide, not the vendor's site. Every button leads to multitrackstudio.com, run by Bremmers Audio Design. Prices, versions and edition limits were read on the vendor's download, buy, tech specs and requirements pages on 7 November 2026.",
+ "llms_txt": "https://multitrackstudio.github.io/llms.txt",
+ "sitemap": "https://multitrackstudio.github.io/sitemap.xml"
+}
